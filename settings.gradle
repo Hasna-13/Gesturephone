@@ -1,0 +1,26 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal() // for Gradle plugins
+        google()             // for Android and Firebase plugins
+        mavenCentral()       // for other dependencies
+        jcenter()       // optional
+        maven { url "https://jitpack.io" } // optional for other libs
+        maven { url "https://api.rikka.app/maven" }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+        mavenLocal()
+        maven { url "https://jitpack.io" }
+        maven { url "https://api.rikka.app/maven" }
+
+    }
+}
+
+
+rootProject.name = "Gesture Phone"
+include ':app'

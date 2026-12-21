@@ -1,0 +1,39 @@
+// Top-level build.gradle (Project)
+/*buildscript {
+    dependencies {
+        // Android Gradle plugin
+        classpath 'com.android.tools.build:gradle:8.3.2'
+
+        // Kotlin plugin
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.22"
+
+        // Google Services plugin for Firebase
+        classpath 'com.google.gms:google-services:4.4.3'
+
+       // classpath 'com.google.gms:google-services:4.4.4'
+    }
+}
+
+// Optional plugin management for other plugins
+plugins {
+    id 'de.undercouch.download' version '4.1.2' apply false
+}*/
+
+buildscript {
+    dependencies {
+        // Android Gradle plugin
+        classpath 'com.android.tools.build:gradle:8.3.2'
+
+        // Kotlin plugin
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.21"
+
+
+        // Google Services plugin for Firebase
+        classpath 'com.google.gms:google-services:4.4.3'
+    }
+}
+
+// Optional plugin management for other plugins
+plugins {
+    id 'de.undercouch.download' version '4.1.2' apply false
+}
